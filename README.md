@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @nkululekoshezi
+- 👋 Hi, I’m @enockshezi
 - 👀 I’m interested in Python based web developement and cybersecurity
 - 🌱 I’m currently learning Django, Java and Python
 - 💞️ I’m looking to collaborate on anything Python and Java
